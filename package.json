@@ -1,0 +1,29 @@
+{
+  "name": "@ada-intelligence/sdk",
+  "version": "0.1.0",
+  "description": "JavaScript/TypeScript SDK for Ada intelligence",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "prepublish": "npm run build"
+  },
+  "keywords": ["ada", "automation", "intelligence", "sdk", "browser"],
+  "author": "Ada Intelligence",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ada-intelligence/ada-sdk-js.git"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "@types/jest": "^29.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
